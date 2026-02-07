@@ -1,5 +1,7 @@
 # SDE ROLE IN FRONTEND OPS 
 How is react different from vanilla js?
+<br>
+</br>
 diff let var const ?
 code problem using let var const // hosting 
 what are promises ?
